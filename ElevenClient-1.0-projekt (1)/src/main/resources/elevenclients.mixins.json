@@ -1,0 +1,17 @@
+{
+  "required": true,
+  "package": "pl.elevenclients.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "MinecraftClientMixin",
+    "GameRendererMixin",
+    "InGameHudMixin",
+    "InGameOverlayRendererMixin",
+    "EntityMixin",
+    "SplashOverlayMixin",
+    "ScreenBackgroundMixin",
+    "PressableWidgetMixin",
+    "ClientPlayNetworkHandlerMixin"
+  ],
+  "injectors": { "defaultRequire": 1 }
+}
